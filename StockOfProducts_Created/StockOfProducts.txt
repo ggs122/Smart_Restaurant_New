@@ -1,0 +1,5 @@
+Relatório de Estoque de produtos:
+
+Cód: 100000500 | Produto: Dell Vale Uva / Lata                | Preço: 7.5 | Qtde: 23
+Cód: 100000501 | Produto: Coca-cola 1LT                       | Preço: 9.5 | Qtde: 13
+Cód: 100000502 | Produto: Ice Tea / Lata - 300ml              | Preço: 4.5 | Qtde: 20

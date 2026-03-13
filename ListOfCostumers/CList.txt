@@ -1,0 +1,7 @@
+Lista de clientes cadastrados:
+
+IdC: 1 | Nome: Oswaldo Junqueira                                  | Mesa Nº: 1   | Contato: (21)97090-5556 | Grupo: NA_MESA         | TIPO:  Titular
+IdC: 2 | Nome: Inácio Lima                                        | Mesa Nº: 4   | Contato: (21)96598-7557 | Grupo: NA_MESA         | TIPO:  Titular
+IdC: 3 | Nome: Farias de Souza                                    | Mesa Nº: 4   | Contato: (21)96598-7557 | Grupo: NA_MESA         | TIPO:  Acompanhante
+IdC: 5 | Nome: Emanoel O. Pires                                   | Mesa Nº: 2   | Contato: (21)96598-5477 | Grupo: NA_MESA         | TIPO:  Titular
+IdC: 6 | Nome: Salomão O. Souza                                   | Mesa Nº: 2   | Contato: (21)96598-5477 | Grupo: NA_MESA         | TIPO:  Acompanhante

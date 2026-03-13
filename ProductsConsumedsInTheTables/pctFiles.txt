@@ -1,0 +1,7 @@
+Lista de produtod consumidos por mesas: Arquivo salvo com sucesso!
+Cód: 100000500 | Produto: Dell Vale Uva / Lata                | Preço: R$ 15,00 | Qtde: 2
+Cód: 100000500 | Produto: Dell Vale Uva / Lata                | Preço: R$ 7,50 | Qtde: 1
+Cód: 100000501 | Produto: Coca-cola 1LT                       | Preço: R$ 9,50 | Qtde: 1
+Cód: 100000502 | Produto: Ice Tea / Lata - 300ml              | Preço: R$ 4,50 | Qtde: 1
+Cód: 100000500 | Produto: Dell Vale Uva / Lata                | Preço: R$ 7,50 | Qtde: 1
+Cód: 100000502 | Produto: Ice Tea / Lata - 300ml              | Preço: R$ 9,00 | Qtde: 2
